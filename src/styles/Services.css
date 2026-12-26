@@ -1,0 +1,40 @@
+/* Services.css */
+.services {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .services h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+  }
+  
+  .services-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 1.5rem;
+  }
+  
+  .service-card {
+    border: 1px solid var(--primary-color);
+    padding: 1.5rem;
+    width: 30%;
+    border-radius: 5px;
+    background-color: var(--secondary-color);
+    text-align: left;
+  }
+  
+  .service-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+  }
+  
+  .service-card p {
+    font-size: 1rem;
+    color: var(--text-color);
+  }
+  

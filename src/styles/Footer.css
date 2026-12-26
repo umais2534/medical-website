@@ -1,0 +1,26 @@
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    background-color: rgb(173, 81, 226);
+    color: white;
+    width: 100%;
+    box-sizing: border-box; 
+  }
+  
+  @media (max-width: 900px) {
+    .footer {
+      flex-direction: column; 
+     
+    }
+  }
+  
+  @media (max-width: 700px) {
+    .footer {
+  
+      padding: 0.5rem; 
+    }
+  }
+  

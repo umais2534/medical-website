@@ -1,0 +1,57 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1%;
+    background: rgb(173, 81, 226);
+    width: 100%; /* Ensure it spans the full width of the screen */
+    box-sizing: border-box; /* Prevent overflow caused by padding */
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    color: white;
+  }
+  
+  .nav-links a {
+    
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .nav-links a:hover {
+    
+    text-decoration: underline;
+  }
+  
+  /* Responsive Design */
+  @media screen and (max-width: 200px) {
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1%;
+        background: rgb(173, 81, 226);
+        width: 100%; /* Ensure it spans the full width of the screen */
+        box-sizing: border-box;
+    }
+  
+    .nav-links {
+      flex-direction: column; /* Make links vertical */
+      gap: 0.5rem; /* Adjust spacing */
+      width: 100%; /* Take full width */
+    }
+  
+    .nav-links a {
+      padding: 0.5rem 0;
+    }
+  }
+  
